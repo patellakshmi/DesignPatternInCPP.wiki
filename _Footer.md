@@ -1,0 +1,1 @@
+Lakshmi S. Patel | IEEE-Scholar | Ex-Amazon, MakeMyTrip
