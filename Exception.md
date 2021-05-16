@@ -19,4 +19,6 @@ When I say throwable item, it means any type of data-type along with exception w
 3. throw MyException();
 4. throw runtime_error("hi"); //build in exception throwing
 
+https://github.com/patellakshmi/DesignPatternInCPP/tree/main/basic/exception
+
 
